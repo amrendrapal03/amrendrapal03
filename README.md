@@ -34,6 +34,24 @@
 - **M.Tech in AI & ML (BITS Pilani)** · **Exec. PGDM (IMT Ghaziabad)** · **B.Tech in EE (MJPRU)**
 
 ---
+---
+
+### 🛠️ Tech I Build With
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,nodejs,postgres,prisma,redis,docker,cloudflare,vercel,githubactions&perline=7" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/Agents-10b981?style=flat-square" />
+</p>
+
+---
 
 ### Writing & Perspectives
 
