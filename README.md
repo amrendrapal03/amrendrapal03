@@ -12,7 +12,7 @@
 
 ### What I'm Building
 
-| Platform | What It Is | Link |
+| Platform | Description | Link |
 |---|---|:---:|
 | **OneAtlas.dev** | Multi-model API gateway with intelligent routing, usage analytics, and unified billing | [oneatlas.dev](https://oneatlas.dev/) |
 | **FrontierAtlas** | AI research intelligence engine connecting papers with live code, benchmarks, and datasets | [frontieratlas.co](https://frontieratlas.co/) |
