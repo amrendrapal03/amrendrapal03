@@ -1,6 +1,6 @@
 # Hi, I'm Amrendra
 
-**General Manager – AI & GenAI Products at Jio Platforms.** Building enterprise AI, agentic systems, and multi-model platforms. Previously scaled products at Flipkart, Paytm, ClearTax, and Udaan.
+**General Manager – AI & GenAI Products at Jio Platforms.** Building enterprise AI, agentic systems, and multi-model platforms. Previously scaled products at Flipkart, Paytm, ClearTax, and Udaan.Currently focusing on building https://oneatlas.dev/
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/palamrendra/)
 [![X](https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/amrendrapal01)
