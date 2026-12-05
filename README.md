@@ -26,7 +26,7 @@
 ### Track Record
 
 - **GM, AI & GenAI Products at Jio Platforms.** Leading enterprise AI strategy, consumer AI platforms, and autonomous multi-agent workflows across JioMart Digital and retail ecosystems.
-- **Product Manager at Flipkart.** Scaled consumer post-purchase journeys, self-service infrastructure, and high-throughput marketplace operations.
+- **Product Manager at Flipkart.** Scaled consumer post-purchase journeys, self-service infrastructure, and high throughput marketplace operations.
 - **Senior Product Manager at ClearTax.** Scaled B2B compliance SaaS and enterprise developer APIs across Indian fintech.
 - **Product Manager at Udaan.** Built core B2B marketplace mechanics, recommendation algorithms, and merchant enablement systems.
 - **Product Manager at Paytm.** Led consumer checkout flows, digital payments infrastructure, and user retention.
